@@ -1,0 +1,16 @@
+.node {
+  border: 1px solid #ccc;
+  padding: 12px;
+  margin: 10px;
+  width: 200px;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.branch {
+  border-color: #6c63ff;
+}
+
+.end {
+  background: #f2f2f2;
+}
